@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://individual-moments-565320.framer.app/sitemap.xml
